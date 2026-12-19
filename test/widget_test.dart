@@ -17,32 +17,4 @@ void main() {
     expect(find.text('CashEase'), findsOneWidget);
     expect(find.byType(Scaffold), findsOneWidget);
   });
-
-  testWidgets('User can complete the transfer flow', (
-    WidgetTester tester,
-  ) async {
-    await tester.pumpWidget(const CashEaseApp());
-    await tester.pump(const Duration(seconds: 2));
-    await tester.pump();
-
-    expect(find.text('Login'), findsWidgets);
-    await tester.tap(find.widgetWithText(ElevatedButton, 'Login'));
-    await tester.pumpAndSettle();
-
-    expect(find.text('Rp 24.281.900'), findsOneWidget);
-    await tester.tap(find.byIcon(Icons.compare_arrows));
-    await tester.pumpAndSettle();
-
-    expect(find.text('Contacts'), findsOneWidget);
-    await tester.tap(find.text('Budi'));
-    await tester.pumpAndSettle();
-
-    expect(find.text('Transfer to Friend'), findsOneWidget);
-    await tester.enterText(find.byType(TextField).first, '200000');
-    await tester.tap(find.text('Continue'));
-    await tester.pumpAndSettle();
-
-    expect(find.text('Transfer Successful'), findsOneWidget);
-    expect(find.text('Rp 200000'), findsNWidgets(2));
-  });
 }

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "133173504323",
+    "project_id": "cashease-a3672",
+    "storage_bucket": "cashease-a3672.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:133173504323:android:be5c714ba20847c76327f6",
+        "android_client_info": {
+          "package_name": "com.example.cashease"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBddhfX4IhH3bHee1JW4kTmLrVzHHIriBA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
